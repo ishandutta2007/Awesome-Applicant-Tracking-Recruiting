@@ -1,10 +1,14 @@
-# Awesome Applicant Tracking & Recruiting [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Awesome Applicant Tracking & Recruiting Banner](assets/banner.svg)
+
+# 🎯 Awesome Applicant Tracking & Recruiting
+
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"/></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 A curated list of the best **open-source Applicant Tracking Systems (ATS)**, **recruiting software**, **HRIS & ERP suites with recruitment modules**, **AI resume parsing & candidate matching tools**, **interview scheduling & coding assessment engines**, and **commercial SaaS recruiting platforms**.
 
 > 🌟 **Star this repository** if you find these open-source ATS and recruiting resources helpful!
 
-## Contents
+## 📑 Contents
 
 - [Open-Source Software](#open-source-software)
   - [Full-Featured Open-Source Applicant Tracking Systems (ATS)](#full-featured-open-source-applicant-tracking-systems-ats)
@@ -19,14 +23,14 @@ A curated list of the best **open-source Applicant Tracking Systems (ATS)**, **r
 
 ---
 
-## Open-Source Software
+## 🛠️ Open-Source Software
 
-### Full-Featured Open-Source Applicant Tracking Systems (ATS)
+### 🏢 Full-Featured Open-Source Applicant Tracking Systems (ATS)
 
 * [OpenCATS](https://github.com/opencats/OpenCATS) [![GitHub stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers) - Mature, widely deployed open-source Applicant Tracking System helping recruiting teams and agencies manage job postings, candidate pipelines, resume indexing, and interview workflows.
 * [CandidATS](https://github.com/tamilamuthan/candidats) [![GitHub stars](https://img.shields.io/github/stars/tamilamuthan/candidats?style=social&color=white)](https://github.com/tamilamuthan/candidats/stargazers) - Open-source recruiting and applicant tracking system built on PHP/MySQL featuring career portals, candidate tagging, email templates, and hiring stage pipelines.
 
-### Open-Source HRIS & ERP Suites with Recruitment Modules
+### 👥 Open-Source HRIS & ERP Suites with Recruitment Modules
 
 * [Odoo Recruitment](https://github.com/odoo/odoo) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR app offering Kanban hiring pipelines, automated resume OCR/parsing, job board publishing, and interview scheduling.
 * [Frappe HR](https://github.com/frappe/hrms) [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) - Modern, full-featured open-source HR and payroll suite featuring job requisitions, applicant tracking, interview feedback scorecards, job offers, and employee onboarding.
@@ -34,20 +38,20 @@ A curated list of the best **open-source Applicant Tracking Systems (ATS)**, **r
 * [OrangeHRM (Open Source)](https://github.com/orangehrm/orangehrm) [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) - Established open-source Human Resource Management system including vacancy publishing, candidate tracking, and interview evaluation modules.
 * [Sentrifugo](https://github.com/sapplica/sentrifugo) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) - Free and open-source HRMS featuring resource requisition, candidate screening, interview rounds, and background check tracking.
 
-### AI Resume Parsing, Semantic Matching & Candidate Screening Tools
+### 🤖 AI Resume Parsing, Semantic Matching & Candidate Screening Tools
 
 * [Docling (IBM Research)](https://github.com/docling-project/docling) [![GitHub stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers) - Open-source document parsing toolkit capable of converting complex multi-column PDF resumes and portfolios into clean structured JSON/Markdown.
 * [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) [![GitHub stars](https://img.shields.io/github/stars/srbhr/Resume-Matcher?style=social&color=white)](https://github.com/srbhr/Resume-Matcher/stargazers) - Open-source AI-powered resume screening and job description matching engine utilizing NLP, vector embeddings, and LLMs to rank and evaluate applicants.
 * [pyresparser](https://github.com/OmkarPathak/pyresparser) [![GitHub stars](https://img.shields.io/github/stars/OmkarPathak/pyresparser?style=social&color=white)](https://github.com/OmkarPathak/pyresparser/stargazers) - Open-source Python resume parser extracting candidate names, contact details, skills, education, and work experience from PDF and DOCX resumes.
 
-### Interview Scheduling, Coding Assessments & Video Interviewing
+### 📅 Interview Scheduling, Coding Assessments & Video Interviewing
 
 * [Cal.com](https://github.com/calcom/cal.com) [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers) - Leading open-source scheduling infrastructure (Calendly / GoodTime alternative) enabling automated multi-timezone interview booking, round-robin recruiter routing, and collective panel scheduling.
 * [Jitsi Meet](https://github.com/jitsi/jitsi-meet) [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers) - Secure, open-source WebRTC video conferencing platform easily embedded into recruiting portals for browser-based candidate interviews.
 * [Judge0](https://github.com/judge0/judge0) [![GitHub stars](https://img.shields.io/github/stars/judge0/judge0?style=social&color=white)](https://github.com/judge0/judge0/stargazers) - Robust, scalable open-source online code execution system ideal for building self-hosted technical coding assessments and live programming tests.
 * [Piston](https://github.com/engineer-man/piston) [![GitHub stars](https://img.shields.io/github/stars/engineer-man/piston?style=social&color=white)](https://github.com/engineer-man/piston/stargazers) - High-performance open-source code execution engine supporting 70+ programming languages for live technical interviews.
 
-### Career Portals, Job Boards & Recruiting Workflow Automation
+### 🌐 Career Portals, Job Boards & Recruiting Workflow Automation
 
 * [n8n](https://github.com/n8n-io/n8n) [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) - Fair-code / open-source workflow automation platform with AI Agent nodes for automating resume screening, Slack hiring manager alerts, and calendar invites.
 * [Documenso](https://github.com/documenso/documenso) [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source DocuSign alternative for sending and tracking digital offer letters, NDAs, and candidate agreements.
@@ -56,11 +60,11 @@ A curated list of the best **open-source Applicant Tracking Systems (ATS)**, **r
 
 ---
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global **Applicant Tracking System (ATS) and recruiting software market** is valued at **$2.5B–$3.5B** for standalone ATS platforms in 2025–2026 (growing at **6.5%–10% CAGR**), while the broader enterprise recruitment and HCM suite ecosystem exceeds **$17B–$18.6B**. Structurally, the sector is **dualistic**: **concentrated at the enterprise tier**—where mega-vendors (SAP SuccessFactors, Workday, Oracle, iCIMS, Greenhouse) capture ~55%–60% of enterprise revenue—yet **moderately-to-highly fragmented across the SME and mid-market tiers**, with thousands of specialized and regional ATS providers competing on pricing, AI sourcing, and vertical workflows.
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -82,11 +86,24 @@ The global **Applicant Tracking System (ATS) and recruiting software market** is
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source Applicant Tracking Systems, HRIS recruiting modules, AI resume parsers, scheduling tools, or hosted recruiting platforms.
 
-## License
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Applicant-Tracking-Recruiting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Applicant-Tracking-Recruiting&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Applicant Tracking & Recruiting**! 🙏 If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your recruiting, HR, and engineering networks
+
+You can also support ongoing curation and open-source work by buying me a coffee via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) ☕.
+
+## 📄 License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
